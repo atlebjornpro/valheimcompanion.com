@@ -1,35 +1,38 @@
 ---
-title: "Valheim Updates: Release Status and Known Issues"
-description: "Valheim 1.0 review status and officially acknowledged issues, including September hotfixes, item stands, achievements, server checks, and source limits."
-updated: 2026-09-17
+title: "Valheim Updates: Current Version and Known Issues"
+description: "Current Valheim release status through hotfix 1.0.32, including crossplay compatibility, Forge changes, achievement fixes, backups, alt-biomes, and server checks."
+updated: 2026-12-01
 ---
 
-**Valheim 1.0 is released.** This page records review status and acknowledged issues as of September 17, 2026. The [patch-notes archive](/patch-notes) holds the individual release summaries.
+**The current published Valheim update is hotfix 1.0.32, released November 30, 2026.** The [patch-notes archive](/patch-notes) holds the individual release summaries and official sources.
 
 ## Current release status
 
 | Announcement | Published | Scope in the announcement |
 |---|---|---|
-| [1.0 release](/patch-notes/v1-0-release) | September 9, 2026 | Full release and Deep North |
-| [1.0.10 hotfix](/patch-notes/v1-0-10) | September 11, 2026 | All platforms; Xbox label 1.0.11 |
-| [1.0.12 hotfix](/patch-notes/v1-0-12) | September 11, 2026 | Steam only; crossplay compatible |
+| [1.0.32 hotfix](/patch-notes/v1-0-32) | November 30, 2026 | Alt-biome rollback and Xbox Quick Resume crash |
+| [1.0.31 hotfix](/patch-notes/v1-0-31) | November 26, 2026 | Achievements, Build UI memory leak, and PS5 frame pacing |
+| [1.0.30 patch](/patch-notes/v1-0-30) | November 25, 2026 | Forge, Deep North, backups, accessibility, performance, and platforms |
+| [1.0.21 patch](/patch-notes/v1-0-21) | October 28, 2026 | Kall, food, achievements, multiplayer, and saves |
 
-These labels describe the cited announcements. Check your platform's changelog for subsequent rollout rather than assuming identical version numbers.
+Patch 1.0.30 changed network compatibility, so servers and clients needed to update together. Hotfixes 1.0.31 and 1.0.32 are network-compatible with 1.0.30 and later; console rollout can still lag without blocking crossplay.
 
-## Acknowledged issues and fixes
+## Current corrections that change older advice
 
-Iron Gate's September 11 notes report fixes for Deep North heavy armor repair, Shaman damage and healing, snow behavior, and sound. The Steam patch addresses unwanted Forge of Potential unlocks, a zone-loading crash, permission IDs, and achievement messaging.
-
-**Item stands still need care:** the Steam fix is conditional. Iron Gate advises backups before removing valuable items from stands encountered since installing 1.0. Read the [hotfix details](/patch-notes/v1-0-12) before doing so.
+- **Forge of Potential:** 1.0.30 increased failure returns, rebalanced idol drops, corrected idol assignments, removed character-name seeding, and moved forge generation farther from the centre in new worlds.
+- **Achievements:** 1.0.30 fixed Frost Foundry crafter credit and 5-star fish credit. The Artisan and The Master Chef broke in that patch and were restored by 1.0.31.
+- **Backups:** 1.0.30 synchronizes character and world backup creation. External pre-update copies remain necessary for a complete rollback.
+- **Deep North and Kall:** snow regenerates, outdoor Krigen and Hexen stop endless pursuit, and Aspects are less likely to escape the boss arena.
+- **Alt-biomes:** 1.0.32 restored Peaceful Meadows and Dark Meadows after they were swapped by the preceding update sequence.
 
 ## Guide review status
 
-The Deep North, region, boss, release, and achievements pages now reference the published notes. Exact Kall combat statistics, summoning quantities, drops, and Forsaken Power remain unverified because the cited notes do not provide them. Console-command names are confirmed; individual descriptions require the installed game's help output.
+The patch archive, Forge, Deep North, Kall, achievements, backup, and server-update pages are reviewed through 1.0.32. Exact Forge failure-return quantities remain intentionally unstated because the official 1.0.30 notes describe the increase without publishing a replacement percentage table.
 
-Mod compatibility and platform-specific hardware performance are not established by these notes. This site has not performed a full game or dedicated-server playtest for this editorial batch.
+Mod compatibility and platform-specific performance still depend on the installed build and third-party software. Official patch notes are not a substitute for testing a modded production world against a rollback copy.
 
 ## Updating a server
 
 Preserve a complete backup, update the application, and test loading, joining, permission lists, and saving. The [server update guide](/servers/updating-a-server) covers the procedure; [connection troubleshooting](/servers/server-not-showing) covers post-update join failures.
 
-**Sources**: [Official 1.0 patch notes](https://www.valheim.com/news/valheim-1-0-has-arrived-/), [September 11 hotfix](https://valheim.com/news/hotfix-1-0-10-1-0-12/), [1.0 FAQ](https://valheim.com/support/valheim-1-0-faq/).
+**Sources**: [Official 1.0.30 notes](https://www.valheimgame.com/news/patch-1-0-30/), [1.0.31 hotfix](https://www.valheimgame.com/news/hotfix-1-0-31/), [1.0.32 hotfix](https://www.valheimgame.com/news/hotfix-1-0-32/), and [1.0 FAQ](https://valheim.com/support/valheim-1-0-faq/).

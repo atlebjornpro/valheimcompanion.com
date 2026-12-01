@@ -67,7 +67,7 @@
   {
     "slug": "/world/locations/forge-of-potential",
     "title": "Forge of Potential: Location, Idols and Upgrade Odds",
-    "description": "Find Valheim's Forge of Potential in the Mountains and learn its 65% upgrade chance, 35% destruction risk, idol types, tiers, and material returns."
+    "description": "Find Valheim's Forge of Potential in the Mountains and learn its upgrade risk, idol types, tier matching, improved failure returns, and 1.0.30 location change."
   },
   {
     "slug": "/items/frostfire-essence",
@@ -262,7 +262,7 @@
   {
     "slug": "/valheim-1-0/achievements-cheats",
     "title": "Valheim 1.0 Achievements: Cheats, Fixes, Old Saves and Opt-In",
-    "description": "How Valheim 1.0 achievements work with old saves, cheat flags, spawned items and modifiers, including the opt-in command and fixes through patch 1.0.21."
+    "description": "How Valheim 1.0 achievements work with old saves, cheat flags, spawned items and modifiers, including the opt-in command and fixes through hotfix 1.0.31."
   },
   {
     "slug": "/guides/getting-started",
@@ -343,6 +343,21 @@
     "slug": "/patch-notes/v1-0-21",
     "title": "Valheim 1.0.21: Kall, Food and Multiplayer Fixes",
     "description": "Valheim 1.0.21 explained: Kall balance and drop fixes, moved Deep North recipes, plantable Timberwood, achievement repairs, and server notes."
+  },
+  {
+    "slug": "/patch-notes/v1-0-30",
+    "title": "Valheim 1.0.30: Forge, Backups and Crossplay Changes",
+    "description": "Valheim 1.0.30 explained: Forge of Potential changes, synchronized backups, Deep North and Kall fixes, accessibility options, and crossplay impact."
+  },
+  {
+    "slug": "/patch-notes/v1-0-31",
+    "title": "Valheim 1.0.31 Hotfix: Achievements and Build UI",
+    "description": "Valheim 1.0.31 restores The Artisan and The Master Chef achievements, fixes a Build UI memory leak and improves PS5 frame pacing."
+  },
+  {
+    "slug": "/patch-notes/v1-0-32",
+    "title": "Valheim 1.0.32 Hotfix: Alt-Biomes and Xbox Crash",
+    "description": "Valheim 1.0.32 restores Peaceful Meadows and Dark Meadows to their intended places and fixes an Xbox Quick Resume crash."
   },
   {
     "slug": "/world/regions/ashlands",
@@ -436,8 +451,8 @@
   },
   {
     "slug": "/patch-notes",
-    "title": "Valheim Patch Notes: 1.0 Release Through 1.0.21",
-    "description": "Official-source summaries of Valheim 1.0 through patch 1.0.21, including Deep North balance, world saves, achievements, servers, and platform notes."
+    "title": "Valheim Patch Notes: 1.0 Release Through 1.0.32",
+    "description": "Official-source summaries of Valheim 1.0 through hotfix 1.0.32, including Forge changes, Deep North balance, saves, achievements, servers, and platforms."
   },
   {
     "slug": "/world/regions/plains",
@@ -471,8 +486,8 @@
   },
   {
     "slug": "/updates",
-    "title": "Valheim Updates: Release Status and Known Issues",
-    "description": "Valheim 1.0 review status and officially acknowledged issues, including September hotfixes, item stands, achievements, server checks, and source limits."
+    "title": "Valheim Updates: Current Version and Known Issues",
+    "description": "Current Valheim release status through hotfix 1.0.32, including crossplay compatibility, Forge changes, achievement fixes, backups, alt-biomes, and server checks."
   },
   {
     "slug": "/world",

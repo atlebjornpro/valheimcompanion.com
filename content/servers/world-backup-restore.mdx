@@ -1,7 +1,7 @@
 ---
 title: "Valheim World Save Location, Backup and Restore"
 description: Find the active Valheim save location on Windows or Linux, create a complete dedicated-server backup, understand automatic retention, and restore safely.
-updated: 2026-10-25
+updated: 2026-12-01
 ---
 
 A useful Valheim backup is more than one copied file. It preserves the active world data, the server's player lists, the launch configuration, and enough version information to reproduce the environment that created the save.
@@ -9,6 +9,8 @@ A useful Valheim backup is more than one copied file. It preserves the active wo
 For an important world, use two layers: Valheim's rotating automatic backups for quick recovery and a separate offline or off-machine copy for failures that affect the whole server directory.
 
 Patch 1.0.17 fixed a rare defect that could erase objects in parts of a world while one large save chunk was being divided into smaller files. Update the server, but preserve a complete pre-update rollback set until the world has loaded, saved, restarted, and been checked in the affected areas.
+
+Patch 1.0.30 fixed character and world backups being created at different points in time. Updated automatic recovery pairs should therefore describe the same moment more reliably. This does not replace an external pre-update copy of the active save root, configuration, permissions, and mod state.
 
 ## Valheim save locations
 
@@ -52,7 +54,7 @@ Iron Gate states that worlds and the three permission files live under the activ
 8. Start the production server and wait for **Game server connected**.
 9. Confirm that the expected world loads and a player can join.
 
-Stopping first matters because copying while the server is writing can capture files from different moments. A timestamped folder prevents a new backup from silently replacing the last known-good one.
+Stopping first matters because a manual copy taken while the server is writing can still capture files from different moments, even after the automatic-backup synchronization fix. A timestamped folder prevents a new backup from silently replacing the last known-good one.
 
 ## Automatic backup settings
 
@@ -154,6 +156,7 @@ Restore and review the permission files, backend, port, password, and applicatio
 
 ## Official sources
 
+- [Valheim 1.0.30 synchronized-backup fix](https://www.valheimgame.com/news/patch-1-0-30/)
 - [Valheim dedicated-server guide](https://valheim.com/support/a-guide-to-dedicated-servers/)
 - [Valheim 1.0 FAQ](https://valheim.com/support/valheim-1-0-faq/)
 - [Valheim save-system testing announcement](https://www.valheimgame.com/news/word-from-the-devs-summoning-our-champions-/)
